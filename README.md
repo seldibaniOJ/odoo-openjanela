@@ -4,17 +4,8 @@ An OpenJanela entry in your Odoo apps menu, so your team reaches your OpenJanela
 server (hosted or self-hosted) in one click — and everything the integration
 needs to get started.
 
-OpenJanela is the quoting, drawing and production engine for window and door
-makers:
+claude
 
-- **Product configurator** with rules-based pricing — price every option
-  without a programmer
-- **Shop drawings** generated from the configuration
-- **Bills of material, cut lists and optimization** (glass, aluminum, vinyl)
-- **Label printing and shop-floor tracking** — batches, stations, barcode scans,
-  QC and packing
-- Works **with Odoo 19**: quote configured windows and doors from the Odoo
-  sales order; prices, drawings and BOMs come back into Odoo
 
 ## What this module is (and is not)
 
